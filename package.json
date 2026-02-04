@@ -1,0 +1,35 @@
+{
+  "name": "@knowledge2/mcp-server",
+  "version": "0.1.0",
+  "description": "K2 MCP server for Claude Code - semantic code search and persistent memory",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "k2-mcp-server": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "k2",
+    "knowledge2",
+    "semantic-search",
+    "rag"
+  ],
+  "author": "Knowledge2",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
